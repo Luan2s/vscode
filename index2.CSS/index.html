@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Luan Modesto</title>
+
+<body>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* IMPORTANTE (Box Model) */
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #010101;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            /* FLEXBOX */
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            /* FLEXBOX */
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+            background: linear-gradient(135deg, #020304, #000000);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* CONTEÚDO */
+        .container {
+            display: flex;
+            /* FLEXBOX */
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: rgb(240, 240, 240);
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 300px;
+            /* FLEXBOX responsivo */
+
+            /* BOX MODEL */
+            margin: 10px;
+            border: 2px solid #ddd;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #060606;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+    </head>
+
+    <body>
+
+        <!--HEADER-->
+        <header>
+            <nav>
+                <h1><img src="apple.jfif" alt="280px"></h1>
+                <div style="width: 300px;"></div>
+                <ul>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">informações</li>
+                    <li><a href="#">Contato </a></li>
+                </ul>
+            </nav>
+            <section id="Menu"></section>
+            <section id="Informações"></section>
+            <section id="Contato"></section>
+        </header>
+
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div>
+                <img src="programador.webp" width="300px">
+                <h2>Bem-vindo </h2>
+                <p>Minha carreira como programador envolve o desenvolvimento de aplicações e sistemas </p>
+
+            </div>
+        </section>
+
+        <!-- CARDS -->
+        <section class="container">
+            <div class="card">
+
+                <h3> Nexora Tech</h3>
+                <p>Atuei criando interfaces com HTML, CSS e JavaScript, melhorando o design e a experiência do usuário
+                    usando Flexbox e layouts responsivos..</p>
+            </div>
+
+            <div class="card">
+                <h3>BluePixel Studio</h3>
+                <p>Trabalhei na criação de layouts modernos, protótipos de sites e identidade visual
+                    e terem presença online mais profissional.</p>
+            </div>
+
+            <div class="card">
+                <h3>DataWave Solutions</h3>
+                <p>Desenvolvi dashboards simples e páginas web para visualização de dados,organizando informações.</p>
+            </div>
+        
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 - Luan</p>
+        </footer>
+    </body>
+
+</html>
+
+
